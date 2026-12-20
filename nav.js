@@ -3,6 +3,32 @@
 'use strict';
 const el=x=>document.getElementById(x), list=q=>[...document.querySelectorAll(q)];
 document.body.classList.add('mmx-ready');
+const menu=document.querySelector('.mm-menu');
+if(menu){
+ const mast=menu.closest('header');
+ const reveal=show=>{mast.classList.toggle('open',show);menu.setAttribute('aria-expanded',String(show))};
+ menu.addEventListener('click',()=>reveal(!mast.classList.contains('open')));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mast.classList.contains('open')){reveal(false);menu.focus()}});
+}
+const objectives=list('[data-aim]'),front=document.querySelector('.front');
+if(front&&objectives.length===3){
+ const story=list('.response');
+ function select(i){
+  front.dataset.selected=String(i);
+  objectives.forEach((a,k)=>{const yes=k===i;a.setAttribute('aria-expanded',String(yes));story[k].hidden=!yes});
+ }
+ objectives.forEach((a,i)=>{
+  a.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();select(i);
+   if(story[i].getBoundingClientRect().top>innerHeight*.78)document.querySelector('.objectives').scrollIntoView({block:'start'});
+  });
+  a.addEventListener('keydown',e=>{let k=['ArrowRight','ArrowDown'].includes(e.key)?1:['ArrowLeft','ArrowUp'].includes(e.key)?-1:0;
+   if(e.key===' '){e.preventDefault();a.click()}
+   if(k){e.preventDefault();const dest=objectives[(i+k+3)%3];dest.focus({preventScroll:true});dest.click()} });
+  document.querySelector('.river .part'+i).addEventListener('click',()=>a.click());
+ });
+ const follow=()=>{let i=story.findIndex(s=>s.id===location.hash.slice(1));if(i>=0)select(i)};
+ select(0);follow();window.addEventListener('hashchange',follow)
+}
 if(el('map') && el('expand')){
  const map=el('map'),pause=el('pause'),expand=el('expand');
  const big=()=>map.classList.contains('big');
@@ -10,7 +36,7 @@ if(el('map') && el('expand')){
   const open=map.classList.toggle('big');
   expand.textContent=open?'Close':'Enlarge';expand.setAttribute('aria-expanded',String(open));
   document.body.classList.toggle('zoom',open);
-  list('.mmx-head,.mmx-foot,.mmx-skip,.intro>div:first-child,.deck,.aside-links').forEach(n=>n.inert=open);
+  list('.mmx-head,.mmx-foot,.mmx-skip,.intro,.deck,.aside-links,.nextchap').forEach(n=>n.inert=open);
   if(open)map.scrollTop=0;
   expand.focus();
  };
