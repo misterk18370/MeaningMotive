@@ -8,22 +8,23 @@ doi:10.5281/zenodo.21348087 · founding statement doi:10.5281/zenodo.21303219
 
 Correspondence: info@themeaningmotive.org
 
-## Architecture (August 2026 rebuild)
+## Architecture (20 December 2026)
 
-Six doors, one room. Every page lives behind one of six relationships to the work:
-**The Idea** (understand it) · **Research** (try to break it) · **Evidence** (check what
-happened) · **State of the Bridge** (watch what changes) · **Tools** (use it) ·
-**Commons** (join it). The complete static listing is at `/sitemap/`.
+Try it, Research, Evidence, Idea Lab, Policy and Library are the primary routes.
+Press, Search and What’s changed have direct links. The /sitemap/ directory is
+a static index. The Research Tree maps nine branches of the scientific programme.
+The Commons and State of the Bridge remain at their original addresses.
 
-- `nav.js` is the single source of truth for the masthead, header and footer, injected on
-  every page. Structural navigation changes are a one-file edit.
-- `style.css` is the base design system; the dated v2 extension block (tags, six-door nav,
-  footer sitemap) sits beneath the original tokens, which are unchanged.
-- Every page follows one template: a one-line `<noscript>` fallback pointing at `/sitemap/`,
-  `<main id="main">` for the skip link, content, then the `nav.js` script tag.
-- Status tags come in two families plus one badge, defined in `TERMS_REGISTER.md`. The
-  hatched UNDER CONSTRUCTION badge is load-bearing: unbuilt artefacts are tagged, never
-  dead-linked.
+Each page carries its navigation in HTML, including when scripts are off.
+Keep shared .mmx-head and .mmx-foot markup consistent, with the current
+location on the matching link. Shared styles live in assets/site.css. New sections
+also use assets/features.css. nav.js enhances map controls, copy, dates and search.
+The original standalone research instrument stays byte-identical. The self-contained
+apprentice exercise is downloadable from /press/. Add public pages to /library/,
+/sitemap/ and sitemap.xml together. Preserve original IDs and check the no-script path.
+
+The 17 July design file is now unambiguously identified under research/records/.
+See the dated corrections at /evidence/#corrections before using historical files.
 
 ## House rules
 

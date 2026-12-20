@@ -9,12 +9,18 @@
 - [The dataset](https://doi.org/10.5281/zenodo.21348087): MMBP-1 complete: data, code, frozen protocols, scoring validation, interactive rendering.
 
 ## The site
+- [Try it](https://themeaningmotive.org/try/): fictional activities and the original experiment.
+- [Follow the argument](https://themeaningmotive.org/evidence/follow-the-argument/): published evidence, limitations and competing explanations.
+- [The Capability Dividend](https://themeaningmotive.org/policy/): a policy proposal. The trial and its thresholds are illustrative.
+- [Idea Lab](https://themeaningmotive.org/idea-lab/): a reusable delegation brief.
+- [Library](https://themeaningmotive.org/library/): find a topic or task.
+- [Changes](https://themeaningmotive.org/changes/): dated revisions and corrections.
 - [The story](https://themeaningmotive.org/story/): the argument in plain language.
 - [Sit the experiment](https://themeaningmotive.org/experiment/): the frozen instrument, sittable in a browser; nothing recorded.
 - [The evidence room](https://themeaningmotive.org/evidence/): DOIs, pre-registration, corrections log, integrity machinery.
 - [The prediction ledger](https://themeaningmotive.org/evidence/predictions/): the bets this theory might lose, kept in public.
 - [Break this](https://themeaningmotive.org/red-team/): submit the strongest attack; the best are published with credit.
-- [The Research Tree](https://themeaningmotive.org/research/programme/): the whole programme on one page; eight branches, each with the result that would kill it.
+- [The Research Tree](https://themeaningmotive.org/research/programme/): nine branches of research, including Meaning.
 - [The Crossings](https://themeaningmotive.org/crossings/): superintelligence is not one crossing; intelligence, control and need can be crossed at different times.
 - [What would change our mind?](https://themeaningmotive.org/research/open-problems/): the public falsification register, discontinuity problem first.
 - [Human agency](https://themeaningmotive.org/human-agency/): welfare is not agency; the six-rung ladder and the Concierge (candidate failure form, not yet formal taxonomy).
@@ -22,5 +28,5 @@
 - [The research neighbourhood](https://themeaningmotive.org/research/neighbourhood/): the work that supports us, threatens us, and preceded us, named honestly.
 - [Do some research](https://themeaningmotive.org/research/do-research/): the researcher front door; independent replications stay independent, nulls publishable.
 - [Press](https://themeaningmotive.org/press/): the quotable figures printed beside what the research does not show.
-- [Sitemap](https://themeaningmotive.org/sitemap/): every page, six doors.
+- [Sitemap](https://themeaningmotive.org/sitemap/): every page, by subject.
 - [Colophon](https://themeaningmotive.org/colophon/): who pays, who decides, who signs.

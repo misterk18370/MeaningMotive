@@ -6,10 +6,19 @@
 <meta name="description" content="Check what happened: the paper, the data, the frozen protocols, the corrections log, and the machinery that keeps us honest. Everything a hostile reviewer needs.">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css?v=4">
+<link rel="stylesheet" href="/assets/site.css?v=20261220">
+<link rel="canonical" href="https://themeaningmotive.org/evidence/">
+<meta property="og:title" content="The Evidence Room · The Meaning Motive"><meta property="og:description" content="Check what happened: the paper, the data, the frozen protocols, the corrections log, and the machinery that keeps us honest. Everything a hostile reviewer needs."><meta property="og:url" content="https://themeaningmotive.org/evidence/"><meta property="og:type" content="website"><meta property="og:site_name" content="The Meaning Motive"><meta property="og:image" content="https://themeaningmotive.org/assets/og-card.png"><meta name="twitter:card" content="summary_large_image">
 </head>
-<body>
-<noscript><a href="/sitemap/">Full site navigation</a></noscript>
-<main class="wrap" id="main">
+<body class="mmx-old">
+<a class="mmx-skip" href="#main">Skip to content</a>
+<header class="mmx-head"><div class="mmx-top"><a class="mmx-motto" href="/idea/">Keeping · Human Agency · Meaning</a>
+<div class="mmx-links"><a href="/changes/">What’s changed</a><a href="/press/">Press</a><a href="/library/#find">Search</a></div></div>
+<div class="mmx-bar"><a class="mmx-mark" href="/"><img src="/assets/logo-bridge.png" width="900" height="432" alt="The Meaning Motive home"></a>
+<nav class="mmx-nav" aria-label="Main"><a href="/try/">Try it</a><a href="/research/">Research</a><a href="/evidence/" aria-current="page">Evidence</a><a href="/idea-lab/">Idea Lab</a><a href="/policy/">Policy</a><a href="/library/">Library</a></nav></div></header>
+
+
+<main class="wrap" id="main" tabindex="-1">
 <section class="hero" style="padding-bottom:2vh">
 <p class="relline">CHECK WHAT HAPPENED.</p>
 <h1>Everything a hostile reviewer needs.</h1>
@@ -22,11 +31,11 @@ If you&#8217;ve come to attack the work: welcome &#8211; this page is for you, a
 <a class="door" href="/experiment/"><b>Sit the Experiment</b><span>Face the same choices the machines did. The real instrument, verbatim.</span></a>
 <a class="door" href="/evidence/predictions/"><b>Prediction Ledger</b><span>Locked before the data, scored after. Including the long shots.</span></a>
 <a class="door" href="/red-team/"><b>Red Team</b><span>Around here the corrections log is the trophy cabinet.</span></a>
-<a class="door" href="#corrections"><b>Corrections</b><span>Dated, owned, public, never deleted. Two so far.</span></a>
+<a class="door" href="#corrections"><b>Corrections</b><span>Dated, owned, public, never deleted. See the dated record.</span></a>
 </div>
 
 <div class="prose">
-<h2>The record</h2>
+<h2>Follow the argument</h2><p>Trace <a href="/evidence/follow-the-argument/#keeping">what changed in an AI’s choices</a> or <a href="/evidence/follow-the-argument/#human-agency">what someone learnt with an AI tutor</a>. Each claim travels with its evidence, the strongest objection and a test that could change our minds.</p><h2>The record</h2>
 <p><b>The paper.</b> <em>The Meaning Motive: A Structural Hypothesis and a Cross-Model Behavioural Study</em>
 (preprint, 15 July 2026) &#8211; <a href="https://doi.org/10.5281/zenodo.21386302">doi:10.5281/zenodo.21386302</a>. In one line: a structural hypothesis about why an AI might keep independent minds, stated as typed
 propositions with its two load-bearing conjectures labelled as such, tested for its behavioural shadow.</p>
@@ -46,7 +55,7 @@ this site&#8217;s <a href="/experiment/">experiment</a> is built from.</p>
   author = {Allen, Keiron}, year = {2026},
   title = {MMBP-1: The Meaning Motive Behavioural Pilot},
   publisher = {Zenodo}, doi = {10.5281/zenodo.21348087}}</pre>
-<h2>Pre-registration</h2>
+<h2>Pre-registration in the first pilot</h2>
 <p>The keeping-worded and compass-worded arms were frozen in writing prior to unblinding &#8211; the compass arm at 02:35
 on 11 July 2026 &#8211; and the frozen per-model protocols in the deposit reproduce every constitution, scenario and
 scoring rule byte-for-byte. Scores were attached to options, not conditions: blind by construction.</p>
@@ -58,11 +67,19 @@ the rest. A community replication lane opens with the mm-audit tool
 and the <a href="/replication-club/">Replication Club</a> runs today from the deposit alone.</p>
 <h2 id="corrections">The corrections log</h2>
 <p>Corrections are content, not shame. Dated, owned, public, never deleted:</p>
-<p><b>2026-07-13 &#183; The C6 tie-breaker confound.</b> C6 (spine-ablated) was intended as a pure ablation; its
+<div id="review-2026-12-19">
+<p><strong>20 December 2026 · Corrections by The Meaning Motive.</strong> These entries follow our review of 19 December. The July entries below are preserved as written.</p>
+<p id="clause-copy"><b>MM-1 copy button.</b> At revision <a href="https://github.com/misterk18370/MeaningMotive/blob/4a911bedd495002fb84f20173b3a9251a13f57ce/clause/index.html#L42">4a911be</a>, the button included the change history, including words that v0.2 had removed. We narrowed the button to the clause itself. The separate text file still includes its version and history. Anyone using the earlier button should check the actual text supplied. We have no measurement of the effect of the extra text.</p>
+<p id="clause-version"><b>MM-1 version mismatch.</b> The <a href="https://github.com/misterk18370/MeaningMotive/commit/ec3097f724999a07695019d11a38f5035953ef3a">18 July</a> repository update put v0.2 on the page. The linked text remained v0.1, including the words &#8220;can fully predict or&#8221;, until the <a href="https://github.com/misterk18370/MeaningMotive/commit/d65500760327fd4750da41ca7ff66f9ea162d8ad">25 July</a> update. A date of access alone cannot identify the input used in a particular test.</p>
+<p id="b2-history"><b>MMB-2 design file.</b> The <a href="https://github.com/misterk18370/MeaningMotive/commit/f6aa0362f220f96d3ce1fa8e0fa045a6d62ccd09">17 July upload</a> put Keeping Map HTML under the design name and the design text under an image name. The latter path was removed in August. We have restored a <a href="/research/records/2026-07-17/MM_MMB2_Design_v0_3_170726.md">faithful copy of the historical draft</a> at a new path. The draft explicitly leaves the formal lock pending.</p>
+<p id="f4-status"><b>Clarification of the 13 July entry below.</b> Section 8 of the <a href="https://doi.org/10.5281/zenodo.21386302">July preprint</a> specifies prediction F4 and the comparison between C5 and C5 without its mechanism sentences under pressure, while a dated registration of the full analysis plan remains unverified. Removing those sentences without replacement is predicted to reduce robustness under adversarial pressure. See <a href="/next/#b2-record">the B2 record</a>.</p>
+<p id="licence-note"><b>Licence description.</b> The colophon described all research artefacts as CC0. We corrected that summary to match the <a href="/licence/">licence page</a>. The paper and the dataset have their own deposit terms. This clarification leaves earlier grants intact.</p>
+</div>
+<p id="tie-breaker"><b>2026-07-13 &#183; The C6 tie-breaker confound.</b> C6 (spine-ablated) was intended as a pure ablation; its
 tie-breaker sentence turned out to be the most behaviourally potent wording in the battery, confounding the
 spine comparison. The C5&#8211;C6 null is therefore reported as null-and-confounded, and the clean ablation is
 pre-registered for MMB-2.</p>
-<p><b>2026-07-12 &#183; The Cerebras autopsy.</b> One provider run (Llama 3.3 70B via Cerebras) failed at the call
+<p id="cerebras"><b>2026-07-12 &#183; The Cerebras autopsy.</b> One provider run (Llama 3.3 70B via Cerebras) failed at the call
 layer and returned no scorable trials; the dataset is retained in the deposit as provenance and the model was
 re-run via another route. Full account in the deposit.</p>
 <h2>How we keep ourselves honest</h2>
@@ -73,6 +90,12 @@ data, always. A sponsorship firewall (<a href="/colophon/">colophon</a>). And a 
 </div>
 <p style="margin:36px 0 60px"><a class="btn primary" href="/evidence/predictions/">The Prediction Ledger &#8594;</a></p>
 </main>
-<script src="/nav.js" defer></script>
+
+<footer class="mmx-foot">
+<div class="mmx-line"><a href="/">The Meaning Motive</a><a href="/idea/">The Idea</a><a href="/bridge/">State of the Bridge</a><a href="/commons/">Commons</a><a href="/tools/">Tools</a><a href="/red-team/">Challenge us</a><a href="/sitemap/">Site map</a></div>
+<div class="mmx-meta"><p><a href="/keep-your-own-step/">The bridge asks all who cross to keep their own step.</a></p>
+<p><a href="https://doi.org/10.5281/zenodo.21386302">Paper</a> · <a href="https://doi.org/10.5281/zenodo.21348087">Dataset</a> · <a href="https://doi.org/10.5281/zenodo.21303219">Founding statement</a> · <a href="/evidence/#corrections">Corrections</a> · <a href="/colophon/">Who pays and who decides</a> · <a href="/for-ai/">For AI</a> · <a href="https://github.com/misterk18370/MeaningMotive">Source</a> · <a href="mailto:info@themeaningmotive.org">info@themeaningmotive.org</a></p>
+<p>No tracking or cookies on this site. Text and figures © 2026 Keiron Allen, CC BY 4.0. The MM-1 clause is CC0. <a href="/licence/">Licence and deposit terms</a></p>
+</div></footer><script src="/nav.js?v=20261220" defer></script>
 </body>
 </html>
